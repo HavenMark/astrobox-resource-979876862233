@@ -1,0 +1,69 @@
+{
+  "item": {
+    "id": "979876862233",
+    "restype": "watchface",
+    "name": "MOLTEN 熔字",
+    "description": "熔字｜让时间拥有温度\n\n灵感源自熔融金属与炽热玻璃，光与热沿着数字缓缓流动，在虚实之间呼吸。抬腕唤醒，微光凝聚，数字逐渐炽亮。\n\n三种显示样式，自定义数据组件与熔岩能量条，搭配双唤醒动画和息屏描边，让每一次抬腕，都点亮时间。",
+    "preview": [
+      "media/02_动图_熔岩流光.webp",
+      "media/03_动图_双唤醒.webp",
+      "media/04_详情图_三种样式.webp",
+      "media/05_详情图_息屏显示.webp",
+      "media/06_详情图_型号适配.webp"
+    ],
+    "icon": "media/00_图标_熔字.webp",
+    "cover": "media/01_主图_熔字.webp",
+    "author": [
+      {
+        "name": "HavenMark",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/MoltenDigits-Watch6.face",
+      "versionCode": 65536
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/MoltenDigits-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/MoltenDigits-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/MoltenDigits-Band10Pro.face",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/MoltenDigits-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/MoltenDigits-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/MoltenDigits-Band9.face",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/MoltenDigits-Band9Pro.face",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
